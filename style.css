@@ -1,0 +1,49 @@
+body {
+
+    font-family: Arial;
+
+    background: #f4f4f4;
+
+    text-align: center;
+
+}
+
+.container {
+
+    position: relative;
+
+    width: 640px;
+
+    margin: auto;
+
+}
+
+video {
+
+    width: 640px;
+
+    border-radius: 10px;
+
+}
+
+canvas {
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+}
+
+#hasil {
+
+    margin-top: 20px;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: blue;
+
+}
